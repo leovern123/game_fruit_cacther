@@ -91,7 +91,16 @@ class _GameScreenState extends State<GameScreen> {
                     AudioManager().toggleMusic();
                   },
                 ),
-        ]
+                IconButton(
+                  icon: const Icon(Icons.volume_up, color: Colors.black),
+                  onPressed: () {
+                    AudioManager().toggleSfx();
+                  },
+                ),
+              ],
+            ),
+          ),
+        ],
       ),
     );
   }
